@@ -54,4 +54,5 @@ A minimalist luxury clothing storefront built with Next.js and Tailwind CSS. The
 
 ✨ Deployment:-
    * This project is Vercel-ready.
+   * https://ryntrah.vercel.app/
    * This project is for demonstration purposes. © 2026 RYNTRAH.
