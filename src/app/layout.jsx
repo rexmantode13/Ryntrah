@@ -29,7 +29,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${outfit.variable} ${inter.variable} scroll-smooth`}>
       <body className="bg-luxury-black text-white antialiased flex flex-col min-h-screen">
-        
+
         {/* Global Navigation & Modals */}
         <Navbar />
         <CartDrawer />
@@ -44,14 +44,14 @@ export default function RootLayout({ children }) {
         {/* Global Editorial Footer */}
         <footer id="about" className="bg-luxury-black border-t border-white/5 pt-20 pb-10 px-6 md:px-12 text-white">
           <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-            
+
             {/* Column 1: Brand details */}
             <div className="space-y-4 md:col-span-2">
               <span className="text-base font-semibold tracking-extreme uppercase font-editorial">RYNTRAH</span>
               <p className="text-xs text-luxury-warmGray font-light max-w-sm leading-relaxed">
                 Elevated Everyday Wear. Inspired by luxury architectural lines, classic structures, and raw streetwear aesthetics. Crafting minimal, timeless pieces of unmatched material excellence.
               </p>
-              
+
               {/* Social links */}
               <div className="flex items-center space-x-5 pt-2">
                 <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors duration-200" aria-label="Instagram">
@@ -97,7 +97,7 @@ export default function RootLayout({ children }) {
 
           {/* Bottom Footer Section */}
           <div className="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-[10px] text-luxury-lightGray tracking-widest uppercase">
-            <span>© 2026 RYNTRAH STUDIO. ALL RIGHTS RESERVED.</span>
+            <span>© 2026 RYNTRAH. ALL RIGHTS RESERVED.</span>
             <div className="flex space-x-6 mt-4 sm:mt-0">
               <a href="#" className="hover:text-white transition-colors duration-200">Privacy Policy</a>
               <a href="#" className="hover:text-white transition-colors duration-200">Terms of Use</a>
