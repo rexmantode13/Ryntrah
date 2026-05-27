@@ -8,10 +8,10 @@ import { useRouter } from 'next/navigation';
 
 export default function CheckoutModal() {
   const router = useRouter();
-  const { 
-    cart, 
-    isCheckoutOpen, 
-    setCheckoutOpen, 
+  const {
+    cart,
+    isCheckoutOpen,
+    setCheckoutOpen,
     clearCart,
     setTempOrder
   } = useCartStore();
@@ -49,10 +49,10 @@ export default function CheckoutModal() {
     // Simulate payment verification
     setTimeout(() => {
       setPaymentState("success");
-      
+
       // Generate simulated order receipt
       const orderId = `RYN-${Math.floor(100000 + Math.random() * 900000)}-AW26`;
-      
+
       const orderDetails = {
         orderId,
         items: [...cart],
@@ -84,20 +84,20 @@ export default function CheckoutModal() {
   return (
     <AnimatePresence>
       <div className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6">
-        
+
         {/* Backdrop */}
-        <div 
+        <div
           className="fixed inset-0 bg-black/90 backdrop-blur-md"
           onClick={() => paymentState === "idle" && setCheckoutOpen(false)}
         />
 
         {/* Modal Panel */}
-        <div 
+        <div
           className="relative w-full max-w-md bg-luxury-black border border-white/5 shadow-2xl p-6 md:p-8 flex flex-col items-center text-white z-10 rounded-sm"
         >
           {/* Close Button (Disabled during processing) */}
           {paymentState === "idle" && (
-            <button 
+            <button
               onClick={() => setCheckoutOpen(false)}
               className="absolute top-4 right-4 p-2 text-white/70 hover:text-white transition-colors duration-200"
               aria-label="Close checkout"
@@ -138,7 +138,7 @@ export default function CheckoutModal() {
                     <span className="text-[8px] text-luxury-lightGray tracking-widest uppercase">UPI ID</span>
                     <span className="text-xs font-mono font-medium text-white/95">{upiId}</span>
                   </div>
-                  <button 
+                  <button
                     onClick={handleCopyUpi}
                     className="p-2 hover:bg-white/5 rounded transition-colors duration-200 text-luxury-warmGray hover:text-white flex items-center gap-1.5 text-[10px] uppercase tracking-wider"
                   >
@@ -162,7 +162,7 @@ export default function CheckoutModal() {
                 <p className="text-[10px] text-luxury-lightGray font-light leading-relaxed">
                   Open any UPI-enabled payment app (GPay, PhonePe, Paytm), scan the code above or transfer to the UPI ID, then click confirmation below.
                 </p>
-                <button 
+                <button
                   onClick={handleIHavePaid}
                   className="w-full py-3.5 bg-white text-luxury-black font-semibold text-xs tracking-extreme uppercase hover:bg-luxury-warmGray transition-colors duration-300 rounded-sm"
                 >

@@ -173,7 +173,7 @@ export default function HomePage() {
       {/* 5. Editorial Philosophy Banner */}
       <section id="philosophy" className="py-28 px-6 md:px-12 bg-luxury-dark border-t border-white/5 flex items-center justify-center scroll-mt-20">
         <div className="max-w-3xl text-center space-y-6">
-          <span className="text-[10px] tracking-extreme text-luxury-lightGray uppercase font-semibold">Our Philosophy</span>
+          <span className="text-[10px] tracking-extreme text-luxury-lightGray uppercase font-semibold">About Us</span>
           <p className="text-lg md:text-2xl font-light tracking-wide text-white/95 leading-relaxed font-editorial">
             “Fashion is not about decoration, it is about refinement. We strip away the noise to expose the integrity of premium cuts, drape, and material structure.”
           </p>
@@ -181,7 +181,7 @@ export default function HomePage() {
             Our design practice centers on the preservation of material integrity and structural form. Each seasonal collection is produced in highly limited runs to minimize environmental impact and eliminate excess production. We curate wardrobes that exist beyond trends, focusing instead on the tactile synergy of fine fibers and clean architectural silhouettes.
           </p>
           <div className="w-12 h-[1px] bg-white/20 mx-auto pt-2" />
-          <p className="text-[9px] tracking-extreme text-luxury-warmGray uppercase">RYNTRAH DESIGN STUDIO</p>
+          <p className="text-[9px] tracking-extreme text-luxury-warmGray uppercase">RYNTRAH DESIGN</p>
         </div>
       </section>
 
