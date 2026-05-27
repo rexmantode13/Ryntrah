@@ -177,7 +177,7 @@ export default function SearchOverlay() {
                       </button>
                     </div>
                   ) : (
-                    <p className="text-sm text-luxury-lightGray">No products match "{searchQuery}"</p>
+                    <p className="text-sm text-luxury-lightGray">No products match &quot;{searchQuery}&quot;</p>
                   )
                 ) : (
                   <div className="grid grid-cols-2 gap-4">
