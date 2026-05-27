@@ -3,7 +3,7 @@ export const products = [
   {
     id: 101,
     name: "Tailored Poplin Shirt",
-    price: 4990,
+    price: 4490,
     category: "shirts",
     images: ["/images/product-male-shirt-front.png", "/images/product-male-shirt-back.png"],
     color: "Charcoal",
