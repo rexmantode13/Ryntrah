@@ -28,7 +28,7 @@ A minimalist luxury clothing storefront built with Next.js and Tailwind CSS. The
 
 ✨ Features
 - Minimalist, high-end design aesthetic
-- Full responsive design (Mobile, Tablet, Desktop)
+- Full responsive design ( Mobile, Tablet, Desktop )
 - Dynamic cart with Quick View, Checkout modals and Payment method (QR Pop-Up)
 - Editorial product displays
 - Smooth Framer Motion page transitions and interactions
